@@ -4,6 +4,8 @@ Clean up your YouTube Music playlists by swiping. Listen to a track, keep it or 
 
 **[⬇ Download for Windows](https://github.com/SSDIS-UA/PlaylistSwiper/releases/latest)**
 
+<img width="1101" height="850" alt="{25B80567-5DBE-492E-A842-B51AE18F0C30}" src="https://github.com/user-attachments/assets/8f301967-071e-4fdc-9317-167e72505e2d" />
+
 ## How it works
 
 1. Paste up to 5 YouTube or YouTube Music playlist links.
